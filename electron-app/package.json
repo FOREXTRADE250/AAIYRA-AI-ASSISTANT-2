@@ -1,0 +1,21 @@
+{
+  "name": "aaiyra-desktop",
+  "version": "1.0.0",
+  "description": "Aaiyra AI Windows 11 Dual-Display Desktop Wrapper (Dashboard + Floating Assistant) — Made by Sudhanshu",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "build:win": "electron-builder --win"
+  },
+  "devDependencies": {
+    "electron": "^34.0.0",
+    "electron-builder": "^25.1.8"
+  },
+  "build": {
+    "appId": "com.prince.aaiyra.desktop",
+    "productName": "Aaiyra AI",
+    "win": {
+      "target": "nsis"
+    }
+  }
+}

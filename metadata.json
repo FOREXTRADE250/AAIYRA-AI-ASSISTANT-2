@@ -1,0 +1,13 @@
+{
+  "name": "Aaiyra AI — Personal Voice Assistant",
+  "description": "Real-time voice-first personal AI operating assistant for Prince featuring Gemini Live audio streaming, Windows PC companion control, live screen and camera vision, real-time location, INR product pricing, and native Android companion architecture. Made by Sudhanshu.",
+  "requestFramePermissions": [
+    "microphone",
+    "camera",
+    "geolocation",
+    "display-capture"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
